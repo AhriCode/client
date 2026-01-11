@@ -29,7 +29,3 @@ Kiro 账号管理客户端，支持 Windows 和 macOS。
 - 切换 IDE 机器码：切换账号时自动更新 Kiro IDE 的机器码
 - 切换系统机器码：切换账号时更新系统注册表机器码（需管理员权限）
 
-## 截图
-
-![登录界面](screenshots/login.png)
-![账号管理](screenshots/accounts.png)
